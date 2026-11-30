@@ -29,7 +29,7 @@ I'm a third-year Computer Science student passionate about learning web developm
 - Built using HTML, CSS and JavaScript.
 
 ### 📫 Connect With Me
-- LinkedIn: Add your LinkedIn profile link here
+- LinkedIn:  - LinkedIn: [My LinkedIn Profile](https://www.linkedin.com/in/pranjali-thakre)
 
 ---
 
