@@ -34,3 +34,9 @@ I'm a third-year Computer Science student passionate about learning web developm
 ---
 
 ⭐ Thanks for visiting my profile!
+
+## 📊 GitHub Stats
+
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=pranjalithakre63&show_icons=true&theme=tokyonight)
+
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=pranjalithakre63&layout=compact&theme=tokyonight)
