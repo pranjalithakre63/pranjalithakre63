@@ -14,11 +14,9 @@ I'm a third-year Computer Science student passionate about learning web developm
 - 🎯 Looking for beginner-friendly internship opportunities
 
 ### 🛠️ Skills & Technologies
-- HTML
-- CSS
-- JavaScript
-- Git & GitHub
-- VS Code
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=html,css,js,git,github,vscode" />
+</p>
 
 ### 📚 Currently Learning
 - JavaScript
